@@ -1,0 +1,10 @@
+docling[chunking]
+psycopg2-binary
+requests
+transformers
+django>=5.0
+pgvector>=0.3
+djangorestframework
+drf-spectacular
+django-cors-headers
+easyocr
